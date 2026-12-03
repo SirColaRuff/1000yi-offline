@@ -101,7 +101,7 @@
 
 - `1000yi-pc-web-v1.054.zip`：Windows PC 网页版，解压后双击 `PC网页版\启动游戏.cmd`。
 - `app-release.apk`：安卓安装包；`app-release.apk.sha256` 是校验文件。
-- `1000亿分之一_安卓包装源码.zip`：安卓工程源码，`app/src/main/assets/web/` 内是启动页、三个版本、存档导入页和启动图。
+- 源码工程不在本次 Release 资产内，避免把构建缓存、签名配置一起打包；需要源码可另行说明。
 - `shot-13` 到 `shot-18`：本版新增界面截图。
 
 ## 版本沿革
