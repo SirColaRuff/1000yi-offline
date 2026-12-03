@@ -32,45 +32,27 @@
 
 **启动页 / 主页（暗色）**
 
-<p align="center">
-  <img src="shot-01-launcher.png" width="300">
-  <img src="shot-02-home.png" width="300">
-</p>
+<p align="center"><img src="shot-01-launcher.png" width="285"> <img src="shot-02-home.png" width="285"></p>
 
 **图鉴入口 / 图鉴列表**
 
-<p align="center">
-  <img src="shot-03-hub.png" width="300">
-  <img src="shot-04-binder.png" width="300">
-</p>
+<p align="center"><img src="shot-03-hub.png" width="285"> <img src="shot-04-binder.png" width="285"></p>
 
 **人物年龄段 / 本地排行榜**
 
-<p align="center">
-  <img src="shot-05-detail.png" width="300">
-  <img src="shot-06-rank.png" width="300">
-</p>
+<p align="center"><img src="shot-05-detail.png" width="285"> <img src="shot-06-rank.png" width="285"></p>
 
 **奖杯 / 市场**
 
-<p align="center">
-  <img src="shot-07-trophy.png" width="300">
-  <img src="shot-08-market.png" width="300">
-</p>
+<p align="center"><img src="shot-07-trophy.png" width="285"> <img src="shot-08-market.png" width="285"></p>
 
 **合成 / 浅色模式主页**
 
-<p align="center">
-  <img src="shot-09-synth.png" width="300">
-  <img src="shot-10-light-home.png" width="300">
-</p>
+<p align="center"><img src="shot-09-synth.png" width="285"> <img src="shot-10-light-home.png" width="285"></p>
 
 **浅色模式市场 / 存档导入页**
 
-<p align="center">
-  <img src="shot-11-light-market.png" width="300">
-  <img src="shot-12-transfer.png" width="300">
-</p>
+<p align="center"><img src="shot-11-light-market.png" width="285"> <img src="shot-12-transfer.png" width="285"></p>
 
 ## 文件说明
 
