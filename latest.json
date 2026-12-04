@@ -15,13 +15,13 @@
   "assets": {
     "android": {
       "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.15/1000yi-v1.15.apk",
-      "size": 16574092,
-      "sha256": "ACE297279E48DF4C694865B35CB3F4DFBFD0D24FE86BC81FCE7A29279F6BC118"
+      "size": 16574380,
+      "sha256": "39E8D9B87DD28ED6C988C463336F09E885819D95ED871C74B635CB8C7C3BF768"
     },
     "pc": {
       "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.15/1000yi-pc-web-v1.15.zip",
-      "size": 15968623,
-      "sha256": "35CF935FC20844B3DAA3EA5153E3A60ED137AB0B6FB06665891DF7B2B3DA526B"
+      "size": 15968925,
+      "sha256": "A8124FC66F603C3872BDF542AA0EC7C57D70BA5EEB7C7FCB9789F39B412753B7"
     }
   }
 }
