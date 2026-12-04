@@ -1,27 +1,26 @@
 {
-  "version": "V1.15",
-  "versionCode": 1150,
-  "tag": "v1.15",
+  "version": "V1.16",
+  "versionCode": 1160,
+  "tag": "v1.16",
   "publishedAt": "2026-12-04",
-  "tags": ["新功能", "修复 BUG"],
+  "tags": ["体验优化"],
   "notes": [
-    "设置里新增版本更新红点与更新详情页。",
-    "修复分享欧气中部分已收集卡牌不显示的问题。",
-    "未更新时点「稍后」或关闭设置，红点消失；同一版本不再提醒。",
-    "V1.14 没有更新检查，第一次升级到 V1.15 请手动安装。"
+    "「欧皇降临」未解锁提示改为「点击解锁」。",
+    "点击卡片仍然进入原来的 5 秒广告解锁流程，解锁后入口常驻。",
+    "V1.15 的更新检查、分享修复与人物池规则保持不变。"
   ],
-  "releaseUrl": "https://github.com/SirColaRuff/1000yi-offline/releases/tag/v1.15",
+  "releaseUrl": "https://github.com/SirColaRuff/1000yi-offline/releases/tag/v1.16",
   "minVersionCode": 0,
   "assets": {
     "android": {
-      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.15/1000yi-v1.15.apk",
-      "size": 16574380,
-      "sha256": "39E8D9B87DD28ED6C988C463336F09E885819D95ED871C74B635CB8C7C3BF768"
+      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.16/1000yi-v1.16.apk",
+      "size": 16574464,
+      "sha256": "F919E1C94526F6E3DECFBB31B0E9AB48F51C08A80CF97572836893D6BB8F916F"
     },
     "pc": {
-      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.15/1000yi-pc-web-v1.15.zip",
-      "size": 15968925,
-      "sha256": "A8124FC66F603C3872BDF542AA0EC7C57D70BA5EEB7C7FCB9789F39B412753B7"
+      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.16/1000yi-pc-web-v1.16.zip",
+      "size": 15968406,
+      "sha256": "D26820BCF1E26BD45F842B8F7ADCCF8761945C5871E0F8B87DEAE461B275BDDF"
     }
   }
 }
