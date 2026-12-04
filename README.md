@@ -67,11 +67,11 @@ V1.060 修正 1 张隐藏收集卡的卡面年龄与寿命数据；具体人物�
 
 | 启动页 · V1.060 | 主页 · V1.060 |
 | --- | --- |
-| <img src="shot-33-v1060-launcher.png" width="290"> | <img src="shot-31-v1059-home.png" width="290"> |
+| <img src="shot-33-v1060-launcher.png" width="290"> | <img src="shot-34-v1060-home.png" width="290"> |
 
 | 分享欧气 · V1.060 |
 | --- |
-| <img src="shot-32-v1059-share.png" width="290"> |
+| <img src="shot-35-v1060-share.png" width="290"> |
 
 > 仓库根目录保留 3 张 V1.060 界面图；更多截图留在本地 `发布文档/V1.060/截图`。
 
@@ -91,4 +91,5 @@ V1.060 修正 1 张隐藏收集卡的卡面年龄与寿命数据；具体人物�
 ## 版本规则
 
 版本号前缀 `1.0` 不变，只递增后面的数字：`1.053 → 1.054 → 1.055 → … → 1.059 → 1.060`。安卓 `versionCode` 与 `versionName` 同步递增。
+
 
