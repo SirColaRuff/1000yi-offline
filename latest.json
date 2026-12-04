@@ -1,0 +1,26 @@
+{
+  "version": "V1.15",
+  "versionCode": 1150,
+  "tag": "v1.15",
+  "publishedAt": "2026-12-04",
+  "tags": ["新功能", "修复 BUG"],
+  "notes": [
+    "设置里新增版本更新红点与更新详情页。",
+    "修复分享欧气中部分已收集卡牌不显示的问题。",
+    "未更新时点「稍后」或关闭设置，红点消失；同一版本不再提醒。"
+  ],
+  "releaseUrl": "https://github.com/SirColaRuff/1000yi-offline/releases/tag/v1.15",
+  "minVersionCode": 0,
+  "assets": {
+    "android": {
+      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.15/1000yi-v1.15.apk",
+      "size": 16574092,
+      "sha256": "ACE297279E48DF4C694865B35CB3F4DFBFD0D24FE86BC81FCE7A29279F6BC118"
+    },
+    "pc": {
+      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.15/1000yi-pc-web-v1.15.zip",
+      "size": 15968623,
+      "sha256": "35CF935FC20844B3DAA3EA5153E3A60ED137AB0B6FB06665891DF7B2B3DA526B"
+    }
+  }
+}
