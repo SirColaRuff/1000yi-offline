@@ -102,7 +102,7 @@
 
 ## 下载
 
-- **Android APK（V1.055，已签名）**：[1000亿分之一_v1.055.apk](https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.055/1000亿分之一_v1.055.apk)
+- **Android APK（V1.055，已签名）**：[1000yi-v1.055.apk](https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.055/1000yi-v1.055.apk)
 - **PC 网页版（V1.055，Windows）**：[1000yi-pc-web-v1.055.zip](https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.055/1000yi-pc-web-v1.055.zip)
 - 网页版解压后双击 `V1.055_网页版/1000亿分之一.html`，不需要 CMD、不需要本地服务器。
 - 安装包与 PC 包不预置存档、成就、图鉴测试数据，新安装即为干净存档。
@@ -111,17 +111,21 @@
 
 | 启动页 · V1.055 | 隐藏 UR · DeepSeek |
 | --- | --- |
-| <img src="shot-13-launcher-share-luck.png" width="290"> | <img src="shot-18-achievements.png" width="290"> |
+| <img src="shot-13-launcher-share-luck.png" width="290"> | <img src="shot-19-hidden-deepseek.png" width="290"> |
 
-| 分享欧气 · 隐藏卡不进池 | 合成 · 清空与 DeepSeek |
+| 隐藏 UR · 彩蛋・零号 | 隐藏成就（不计入 111） |
 | --- | --- |
-| <img src="shot-14-share-luck.png" width="290"> | <img src="shot-16-merge-clear.png" width="290"> |
+| <img src="shot-20-hidden-egg.png" width="290"> | <img src="shot-21-achievements-hidden.png" width="290"> |
+
+| 分享欧气 · 隐藏卡不进池 | 合成 · DeepSeek |
+| --- | --- |
+| <img src="shot-22-share-luck-v1055.png" width="290"> | <img src="shot-23-merge-deepseek.png" width="290"> |
 
 > V1.055 的隐藏卡、隐藏成就、彩蛋卡面截图见 Release 附件与仓库 `发布文档/V1.055/截图`。
 
 ## 文件说明
 
-- `1000亿分之一_v1.055.apk`：安卓安装包；`1000亿分之一_v1.055.apk.sha256` 是校验文件。
+- `1000yi-v1.055.apk`：安卓安装包；`1000yi-v1.055.apk.sha256` 是校验文件。
 - `1000yi-pc-web-v1.055.zip`：Windows PC 网页版，解压后进入 `V1.055_网页版`，双击 `1000亿分之一.html`。
 - 源码工程不放在 Release 资产内，避免把构建缓存、签名配置一起打包。
 
