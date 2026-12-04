@@ -73,7 +73,7 @@ PC ZIP SHA-256：`35CF935FC20844B3DAA3EA5153E3A60ED137AB0B6FB06665891DF7B2B3DA52
 
 ## 界面
 
-| 更新提醒 · V1.15 | 更新详情 · V1.15 |
+| 更新提醒（V1.14 → V1.15） | 更新详情（V1.14 → V1.15） |
 | --- | --- |
 | <img src="shot-v115-update.png" width="290"> | <img src="shot-v115-detail.png" width="290"> |
 
