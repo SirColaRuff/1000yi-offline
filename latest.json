@@ -1,26 +1,28 @@
 {
-  "version": "V1.16",
-  "versionCode": 1160,
-  "tag": "v1.16",
-  "publishedAt": "2026-12-04",
-  "tags": ["体验优化"],
-  "notes": [
-    "「欧皇降临」未解锁提示改为「点击解锁」。",
-    "点击卡片仍然进入原来的 5 秒广告解锁流程，解锁后入口常驻。",
-    "V1.15 的更新检查、分享修复与人物池规则保持不变。"
+  "version": "V1.40",
+  "versionCode": 1400,
+  "tag": "v1.40",
+  "publishedAt": "2026-12-05",
+  "tags": [
+    "体验优化"
   ],
-  "releaseUrl": "https://github.com/SirColaRuff/1000yi-offline/releases/tag/v1.16",
+  "notes": [
+    "分享选择人物心形改为显示主图鉴收藏，不再是已选状态。",
+    "心形只展示不可点，选卡只点卡面；全部 / 收藏 / 已选仅做预览筛选。",
+    "包含 V1.16 之后的内容包、排序、返回按钮等累计更新。"
+  ],
+  "releaseUrl": "https://github.com/SirColaRuff/1000yi-offline/releases/tag/v1.40",
   "minVersionCode": 0,
   "assets": {
     "android": {
-      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.16/1000yi-v1.16.apk",
-      "size": 16574464,
-      "sha256": "F919E1C94526F6E3DECFBB31B0E9AB48F51C08A80CF97572836893D6BB8F916F"
+      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.40/1000yi-v1.40.apk",
+      "size": 17111414,
+      "sha256": "FF2DE53A12311EBE1AA8EF4211B492DF070382C3283AC1543A1FEDBFBCAC4A97"
     },
     "pc": {
-      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.16/1000yi-pc-web-v1.16.zip",
-      "size": 15968406,
-      "sha256": "D26820BCF1E26BD45F842B8F7ADCCF8761945C5871E0F8B87DEAE461B275BDDF"
+      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.40/1000yi-pc-web-v1.40.zip",
+      "size": 16407999,
+      "sha256": "7D9991EBAA1AF1CDEA1D23BAC880C97FD7DA6CF2105623B46B32F4B054C0D6B0"
     }
   }
 }
