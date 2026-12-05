@@ -1,31 +1,31 @@
 {
-  "version": "V1.44",
-  "versionCode": 1440,
-  "tag": "v1.44",
-  "publishedAt": "2026-12-05",
+  "version": "V1.46",
+  "versionCode": 1460,
+  "tag": "v1.46",
+  "publishedAt": "2026-12-06",
   "tags": [
-    "内容包计数修复",
-    "选中态修复",
-    "分享选择人物"
+    "成就扩充",
+    "UR猎手回归",
+    "隐藏成就"
   ],
   "notes": [
-    "图鉴与分享选择人物的内容包弹窗：全部内容 / 原版内容不再显示持有卡数。",
-    "DLC 电影包继续独立统计电影包人物卡，显示为 0 / 6 张。",
-    "去掉内容包与分类选项选中后左侧的黑色竖条。",
-    "分享选择人物顶部在无卡数时不再显示「已收录」前缀。"
+    "A103 恢复为「UR猎手」，原 A103「蒋宋联姻」迁移为 A122；旧存档自动迁移。",
+    "补入 A104–A107 名人包制霸、A113/A114 时代成就、A116 中华朝代巡礼、A117/A118 人生阶段成就。",
+    "新增隐藏成就 S007「发现失业人士」，与 S001 共用「神 改编者」触发；S 系列不计入总数。",
+    "成就总数 112 → 122，全收集测试 122/122；修正「五洲群星」在只有 4 位大洋洲人物时无法完成的问题。"
   ],
-  "releaseUrl": "https://github.com/SirColaRuff/1000yi-offline/releases/tag/v1.44",
+  "releaseUrl": "https://github.com/SirColaRuff/1000yi-offline/releases/tag/v1.46",
   "minVersionCode": 0,
   "assets": {
     "android": {
-      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.44/1000yi-v1.44.apk",
-      "size": 17114130,
-      "sha256": "3B525DB7C378085934927DAD54A67CFEDD07148D209A8A009EC7B59444987811"
+      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.46/1000yi-v1.46.apk",
+      "size": 17116126,
+      "sha256": "293FB97C411268083B3BC08D2F7CD0B3284576DCD03901065DCB5FE9CC836FD6"
     },
     "pc": {
-      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.44/1000yi-pc-web-v1.44.zip",
-      "size": 16502846,
-      "sha256": "22200422C0F84EB34EDD9799555C8793E6ED704B7DEE316F2295AC7B437B413C"
+      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.46/1000yi-pc-web-v1.46.zip",
+      "size": 16411613,
+      "sha256": "A5A798376F9F50386A9EB6FC47BC51C9765158FE88F631E063F393C036F7D316"
     }
   }
 }
