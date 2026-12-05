@@ -1,31 +1,31 @@
 {
-  "version": "V1.43",
-  "versionCode": 1430,
-  "tag": "v1.43",
+  "version": "V1.44",
+  "versionCode": 1440,
+  "tag": "v1.44",
   "publishedAt": "2026-12-05",
   "tags": [
-    "内容包统计",
-    "成就完成度",
-    "DLC 独立计数"
+    "内容包计数修复",
+    "选中态修复",
+    "分享选择人物"
   ],
   "notes": [
-    "商店内容包「原版内容」不再显示持有卡数，后面保持空白。",
-    "成就页与「选择成就」改为显示成就完成度（已完成 / 总数 个）。",
-    "DLC 电影包独立统计电影包人物卡，显示为 0 / 6 张；欧气分享「选择人物」同步显示。",
-    "保留 V1.42 安卓相册导入修复、V1.41 商场间距与成就页签修正。"
+    "图鉴与分享选择人物的内容包弹窗：全部内容 / 原版内容不再显示持有卡数。",
+    "DLC 电影包继续独立统计电影包人物卡，显示为 0 / 6 张。",
+    "去掉内容包与分类选项选中后左侧的黑色竖条。",
+    "分享选择人物顶部在无卡数时不再显示「已收录」前缀。"
   ],
-  "releaseUrl": "https://github.com/SirColaRuff/1000yi-offline/releases/tag/v1.43",
+  "releaseUrl": "https://github.com/SirColaRuff/1000yi-offline/releases/tag/v1.44",
   "minVersionCode": 0,
   "assets": {
     "android": {
-      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.43/1000yi-v1.43.apk",
-      "size": 17114034,
-      "sha256": "81A76EC9F6677D304B8A4512C52172D61079A3A914E9998A0B4D8AD9D66FAC0D"
+      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.44/1000yi-v1.44.apk",
+      "size": 17114130,
+      "sha256": "3B525DB7C378085934927DAD54A67CFEDD07148D209A8A009EC7B59444987811"
     },
     "pc": {
-      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.43/1000yi-pc-web-v1.43.zip",
-      "size": 16502767,
-      "sha256": "1870F34B3C5BF2532BB3A33E1182F685759FC7D6B9049622E9BF51EAC4CB2849"
+      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.44/1000yi-pc-web-v1.44.zip",
+      "size": 16502846,
+      "sha256": "22200422C0F84EB34EDD9799555C8793E6ED704B7DEE316F2295AC7B437B413C"
     }
   }
 }
