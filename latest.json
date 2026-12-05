@@ -1,30 +1,32 @@
 {
-  "version": "V1.47",
-  "versionCode": 1470,
-  "tag": "v1.47",
+  "version": "V1.51",
+  "versionCode": 1510,
+  "tag": "v1.51",
   "publishedAt": "2026-12-06",
   "tags": [
-    "稀有度按钮修复",
-    "分享选择成就",
-    "CSS 修复"
+    "分享筛选右对齐",
+    "图鉴布局复用",
+    "UI 手册"
   ],
   "notes": [
-    "修复欧气分享「选择成就」页的稀有度排序控件：文字按钮自带的边框、白底和阴影被去掉，文字与箭头重新合成一个胶囊。",
-    "桌面 1000×900 与手机 390×844 视口均验证通过，箭头不再单独悬在右侧。",
-    "本版只改 CSS；成就数据、存档、抽卡逻辑与 V1.46 一致。"
+    "按「图鉴 / 合成」页的筛选布局重做「欧气分享 → 选择人物」：排序按钮靠左，N / R / SR / SSR / UR 稀有度组在右侧紧凑排列。",
+    "稀有度组右边缘与卡片区、顶部页签对齐，不再在右侧留出大片空白；保留 390 / 412 / 360 / 320 宽度下的单行布局。",
+    "「选择成就」保持全部 / 进行中 / 已达成与全部分类 / 稀有度同排，右侧控件贴右。",
+    "新增根目录 UI手册.md，记录 UI 规范、筛选/弹窗逻辑和发布前检查清单。",
+    "本版只改 CSS；成就数据、存档、抽卡逻辑不变。"
   ],
-  "releaseUrl": "https://github.com/SirColaRuff/1000yi-offline/releases/tag/v1.47",
+  "releaseUrl": "https://github.com/SirColaRuff/1000yi-offline/releases/tag/v1.51",
   "minVersionCode": 0,
   "assets": {
     "android": {
-      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.47/1000yi-v1.47.apk",
-      "size": 17116426,
-      "sha256": "D7EEC00890BD2C1F9CB33569714A3CB007FCB3C79927AD301EA17651A1C4BA8C"
+      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.51/1000yi-v1.51.apk",
+      "size": 17117782,
+      "sha256": "EFD7ACC14676D05E9898AE0A7292339B1EE7449F87BD39CA7862A61F28A8E7D7"
     },
     "pc": {
-      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.47/1000yi-pc-web-v1.47.zip",
-      "size": 16411920,
-      "sha256": "FFB2B2C6B315BEAB40DB878ADA1B4CBC9E24EB21BA9724DA3061F1F888ED6069"
+      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.51/1000yi-pc-web-v1.51.zip",
+      "size": 16507396,
+      "sha256": "5A161EE02A06926B51D5673041C4137EC0D5E8D56112A73F790426AAEFFAE1A4"
     }
   }
 }
