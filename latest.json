@@ -1,32 +1,30 @@
 {
-  "version": "V1.51",
-  "versionCode": 1510,
-  "tag": "v1.51",
+  "version": "V1.52",
+  "versionCode": 1520,
+  "tag": "v1.52",
   "publishedAt": "2026-12-06",
   "tags": [
-    "分享筛选右对齐",
-    "图鉴布局复用",
-    "UI 手册"
+    "UR 合成修复",
+    "合成回归"
   ],
   "notes": [
-    "按「图鉴 / 合成」页的筛选布局重做「欧气分享 → 选择人物」：排序按钮靠左，N / R / SR / SSR / UR 稀有度组在右侧紧凑排列。",
-    "稀有度组右边缘与卡片区、顶部页签对齐，不再在右侧留出大片空白；保留 390 / 412 / 360 / 320 宽度下的单行布局。",
-    "「选择成就」保持全部 / 进行中 / 已达成与全部分类 / 稀有度同排，右侧控件贴右。",
-    "新增根目录 UI手册.md，记录 UI 规范、筛选/弹窗逻辑和发布前检查清单。",
-    "本版只改 CSS；成就数据、存档、抽卡逻辑不变。"
+    "修复 UR 合成 UR 仍产出材料本人的问题：mergeDraw 新增 excludedIds，按 identity.id 排除材料的所有年龄段；mergeCommit 传入材料 ID 集合。",
+    "没有其他名人可出时返回 null，提示“这次没有抽到可用的新人物”，材料不扣除。",
+    "normal / original / ur80 共 1,680 次合成回归通过，bad=0、changedOnNull=0，材料 ID 命中 0。",
+    "版本号 V1.52，安卓 versionCode 1520 / versionName 1.52。"
   ],
-  "releaseUrl": "https://github.com/SirColaRuff/1000yi-offline/releases/tag/v1.51",
+  "releaseUrl": "https://github.com/SirColaRuff/1000yi-offline/releases/tag/v1.52",
   "minVersionCode": 0,
   "assets": {
     "android": {
-      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.51/1000yi-v1.51.apk",
-      "size": 17117782,
-      "sha256": "EFD7ACC14676D05E9898AE0A7292339B1EE7449F87BD39CA7862A61F28A8E7D7"
+      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.52/1000yi-v1.52.apk",
+      "size": 17123570,
+      "sha256": "87C9CCD1F25419419A3532D60CE449EF2A92B997E0BDEA4C0B7DC1B183DDEF91"
     },
     "pc": {
-      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.51/1000yi-pc-web-v1.51.zip",
-      "size": 16507396,
-      "sha256": "5A161EE02A06926B51D5673041C4137EC0D5E8D56112A73F790426AAEFFAE1A4"
+      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.52/1000yi-pc-web-v1.52.zip",
+      "size": 16512143,
+      "sha256": "6748AE3B20783612E3922066813CF5F437DD309D6554F80484917D5AD896FAA0"
     }
   }
 }
