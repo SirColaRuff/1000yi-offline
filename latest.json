@@ -1,30 +1,31 @@
 {
-  "version": "V1.52",
-  "versionCode": 1520,
-  "tag": "v1.52",
-  "publishedAt": "2026-12-06",
+  "version": "V1.61",
+  "versionCode": 1610,
+  "tag": "v1.61",
+  "publishedAt": "2026-12-07",
   "tags": [
-    "UR 合成修复",
-    "合成回归"
+    "人物简介",
+    "界面优化"
   ],
   "notes": [
-    "修复 UR 合成 UR 仍产出材料本人的问题：mergeDraw 新增 excludedIds，按 identity.id 排除材料的所有年龄段；mergeCommit 传入材料 ID 集合。",
-    "没有其他名人可出时返回 null，提示“这次没有抽到可用的新人物”，材料不扣除。",
-    "normal / original / ur80 共 1,680 次合成回归通过，bad=0、changedOnNull=0，材料 ID 命中 0。",
-    "版本号 V1.52，安卓 versionCode 1520 / versionName 1.52。"
+    "增加人物简介功能：全库 1983 条人物资料已接入简介弹窗，人物卡可查看完整简介、生卒、出生地和身份。",
+    "出生地不详或未确证时沿用卡片国家；历史国名与今天叫法相同只写地名，不同才加“现国家”，例如波斯（现伊朗）、阿卡德（现伊拉克）、巴比伦（现伊拉克）、斯巴达（现希腊）、本都（现土耳其）。",
+    "简介弹窗沿用 390/360/320 三档自然排版，长姓名徽章在左、姓名在右自动换行；修复“出生地：出生地：”重复前缀。",
+    "李冶使用精确百科词条 1035519；未找到可用的国内中文维基镜像，百科按钮仍走百度百科。",
+    "版本号 V1.61，安卓 versionCode 1610 / versionName 1.61。"
   ],
-  "releaseUrl": "https://github.com/SirColaRuff/1000yi-offline/releases/tag/v1.52",
+  "releaseUrl": "https://github.com/SirColaRuff/1000yi-offline/releases/tag/v1.61",
   "minVersionCode": 0,
   "assets": {
     "android": {
-      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.52/1000yi-v1.52.apk",
-      "size": 17123570,
-      "sha256": "87C9CCD1F25419419A3532D60CE449EF2A92B997E0BDEA4C0B7DC1B183DDEF91"
+      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.61/1000yi-v1.61.apk",
+      "size": 17330591,
+      "sha256": "71B9BA9953CEE7AF286579FD3430518A27E3E068ACB4F26DDF532DC755B612EF"
     },
     "pc": {
-      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.52/1000yi-pc-web-v1.52.zip",
-      "size": 16512143,
-      "sha256": "6748AE3B20783612E3922066813CF5F437DD309D6554F80484917D5AD896FAA0"
+      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.61/1000yi-pc-web-v1.61.zip",
+      "size": 16720183,
+      "sha256": "965443FABF573EAE7E8F7ADB76C59B44DB289ADABB4A52A52B2F93E823E4C7AD"
     }
   }
 }
