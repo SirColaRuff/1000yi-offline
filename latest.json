@@ -1,31 +1,31 @@
 {
-  "version": "V1.61",
-  "versionCode": 1610,
-  "tag": "v1.61",
+  "version": "V1.62",
+  "versionCode": 1620,
+  "tag": "v1.62",
   "publishedAt": "2026-12-07",
+  "summary": "增加人物简介功能",
   "tags": [
     "人物简介",
-    "界面优化"
+    "更新公告"
   ],
   "notes": [
-    "增加人物简介功能：全库 1983 条人物资料已接入简介弹窗，人物卡可查看完整简介、生卒、出生地和身份。",
-    "出生地不详或未确证时沿用卡片国家；历史国名与今天叫法相同只写地名，不同才加“现国家”，例如波斯（现伊朗）、阿卡德（现伊拉克）、巴比伦（现伊拉克）、斯巴达（现希腊）、本都（现土耳其）。",
-    "简介弹窗沿用 390/360/320 三档自然排版，长姓名徽章在左、姓名在右自动换行；修复“出生地：出生地：”重复前缀。",
-    "李冶使用精确百科词条 1035519；未找到可用的国内中文维基镜像，百科按钮仍走百度百科。",
-    "版本号 V1.61，安卓 versionCode 1610 / versionName 1.61。"
+    "更新弹窗摘要支持 latest.json 的 summary 字段，优先显示自定义文案。",
+    "未填写 summary 时，普通更新显示「修复部分 BUG · 优化体验」；tags 含 DLC/大型时显示「大型 DLC 更新包」。",
+    "本版弹窗摘要显示「增加人物简介功能」，人物简介功能与 1983 条人物资料沿用 V1.61。",
+    "版本号 V1.62，安卓 versionCode 1620 / versionName 1.62。"
   ],
-  "releaseUrl": "https://github.com/SirColaRuff/1000yi-offline/releases/tag/v1.61",
+  "releaseUrl": "https://github.com/SirColaRuff/1000yi-offline/releases/tag/v1.62",
   "minVersionCode": 0,
   "assets": {
     "android": {
-      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.61/1000yi-v1.61.apk",
-      "size": 17330591,
-      "sha256": "71B9BA9953CEE7AF286579FD3430518A27E3E068ACB4F26DDF532DC755B612EF"
+      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.62/1000yi-v1.62.apk",
+      "size": 17325987,
+      "sha256": "52ECA27C2BB2A5A542405084DCB97441152A746D6347F5DE7BC6C44C98A0B033"
     },
     "pc": {
-      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.61/1000yi-pc-web-v1.61.zip",
-      "size": 16720183,
-      "sha256": "965443FABF573EAE7E8F7ADB76C59B44DB289ADABB4A52A52B2F93E823E4C7AD"
+      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.62/1000yi-pc-web-v1.62.zip",
+      "size": 16716311,
+      "sha256": "AA31427A15B888909DF57CD8E7E2504A8B21FFFA04EC5DDFE87AE5D3B703B8C5"
     }
   }
 }
