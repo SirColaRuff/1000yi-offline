@@ -1,31 +1,32 @@
 {
-  "version": "V1.62",
-  "versionCode": 1620,
-  "tag": "v1.62",
-  "publishedAt": "2026-12-07",
-  "summary": "增加人物简介功能",
+  "version": "V1.64",
+  "versionCode": 1640,
+  "tag": "v1.64",
+  "publishedAt": "2026-12-08",
+  "summary": "增加了彩蛋人物简介 更新新的人物卡",
   "tags": [
-    "人物简介",
-    "更新公告"
+    "彩蛋人物",
+    "新人物卡"
   ],
   "notes": [
-    "更新弹窗摘要支持 latest.json 的 summary 字段，优先显示自定义文案。",
-    "未填写 summary 时，普通更新显示「修复部分 BUG · 优化体验」；tags 含 DLC/大型时显示「大型 DLC 更新包」。",
-    "本版弹窗摘要显示「增加人物简介功能」，人物简介功能与 1983 条人物资料沿用 V1.61。",
-    "版本号 V1.62，安卓 versionCode 1620 / versionName 1.62。"
+    "增加了彩蛋人物简介 更新新的人物卡",
+    "彩蛋歌手瑞克·艾斯利补写人物简介，重点介绍《Never Gonna Give You Up》与 Rickroll（瑞克摇摆，中文常称「你被骗了」）梗；卡面恢复「简介」按钮。",
+    "新增 SSR「佛朗哥·弗雷达」特殊人物卡：隐藏 ID 100000001006，白发像素小人、六维属性、三项天赋与人物简介。",
+    "三份 HTML（normal.html / original.html / ur80.html）同步；V1.63 的人物卡改动一并进入本版。",
+    "版本号 V1.64，安卓 versionCode 1640 / versionName 1.64。"
   ],
-  "releaseUrl": "https://github.com/SirColaRuff/1000yi-offline/releases/tag/v1.62",
+  "releaseUrl": "https://github.com/SirColaRuff/1000yi-offline/releases/tag/v1.64",
   "minVersionCode": 0,
   "assets": {
     "android": {
-      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.62/1000yi-v1.62.apk",
-      "size": 17325987,
-      "sha256": "52ECA27C2BB2A5A542405084DCB97441152A746D6347F5DE7BC6C44C98A0B033"
+      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.64/1000yi-v1.64.apk",
+      "size": 17330239,
+      "sha256": "1D638B2FCB87B28251D56DE1DFDD713800118A75CEAD908E9124259DE6DB6A07"
     },
     "pc": {
-      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.62/1000yi-pc-web-v1.62.zip",
-      "size": 16716311,
-      "sha256": "AA31427A15B888909DF57CD8E7E2504A8B21FFFA04EC5DDFE87AE5D3B703B8C5"
+      "url": "https://github.com/SirColaRuff/1000yi-offline/releases/download/v1.64/1000yi-pc-web-v1.64.zip",
+      "size": 16719843,
+      "sha256": "425627026127F1B6DB15E49F1F9814F1278CE0A485D4654975D1251E60820406"
     }
   }
 }
